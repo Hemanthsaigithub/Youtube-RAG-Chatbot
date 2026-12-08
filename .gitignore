@@ -1,0 +1,7 @@
+
+venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+youtube_faiss_index/
